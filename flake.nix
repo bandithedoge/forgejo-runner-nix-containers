@@ -32,6 +32,7 @@
             pkgs.git-lfs
             pkgs.jq
             pkgs.nodejs_24
+            pkgs.sudo
             ./files
           ];
         in
